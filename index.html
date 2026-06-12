@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGRO FORTE - Futuro Sustentável</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f4f9f4;color:#333;}
+nav{position:fixed;top:0;width:100%;background:#1B5E20;padding:15px;z-index:1000;}
+nav ul{display:flex;justify-content:center;list-style:none;gap:30px;}
+nav a{color:white;text-decoration:none;font-weight:600;transition:.3s;}
+nav a:hover{color:#A5D6A7;}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;position:relative;overflow:hidden;}
+header video{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:0.7;}
+header h1{font-size:4rem;}
+header p{font-size:1.3rem;margin-top:20px;max-width:700px;}
+header .btn{margin-top:25px;padding:15px 35px;background:#4CAF50;color:white;border:none;border-radius:50px;cursor:pointer;font-size:18px;transition:.3s;}
+header .btn:hover{background:#2E7D32;transform:scale(1.05);}
+section{padding:80px 10%;}
+.titulo{text-align:center;margin-bottom:40px;font-size:2.5rem;color:#1B5E20;}
+.pesquisa{display:flex;justify-content:center;margin-bottom:50px;}
+.pesquisa input{width:60%;padding:15px;border:2px solid #4CAF50;border-radius:50px 0 0 50px;font-size:16px;}
+.pesquisa button{padding:15px 30px;border:none;background:#4CAF50;color:white;cursor:pointer;border-radius:0 50px 50px 0;}
+.article-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;}
+.article-card{background:white;border-radius:20px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.1);transition:.4s;}
+.article-card:hover{transform:translateY(-10px);}
+.article-card img{width:100%;height:220px;object-fit:cover;}
+.article-content{padding:20px;}
+.article-content h3{color:#2E7D32;margin-bottom:10px;}
+.article-content p{margin-bottom:15px;}
+.article-content a{color:#1B5E20;text-decoration:none;font-weight:600;transition:.3s;}
+.article-content a:hover{color:#4CAF50;text-decoration:underline;}
+.video{text-align:center;background:white;}
+.video iframe{width:90%;max-width:1000px;height:550px;border:none;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.2);}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+.galeria img{width:100%;height:250px;object-fit:cover;border-radius:15px;cursor:pointer;transition:.4s;}
+.galeria img:hover{transform:scale(1.05);}
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);justify-content:center;align-items:center;z-index:9999;}
+.modal img{max-width:90%;max-height:90%;border-radius:20px;}
+.stats{display:flex;justify-content:space-around;flex-wrap:wrap;margin-top:50px;}
+.stat{background:#2E7D32;color:white;padding:40px;border-radius:20px;margin:15px;flex:1;min-width:200px;text-align:center;}
+.stat h2{font-size:3rem;}
+.stat p{margin-top:10px;font-weight:600;font-size:1.1rem;}
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+.testimonial{background:white;padding:25px;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,.1);}
+.testimonial p{margin-bottom:15px;font-style:italic;}
+.testimonial h4{color:#2E7D32;}
+form{max-width:600px;margin:auto;display:flex;flex-direction:column;gap:15px;}
+form input, form textarea{padding:15px;border:2px solid #4CAF50;border-radius:10px;font-size:16px;width:100%;}
+form button{padding:15px;background:#4CAF50;color:white;border:none;border-radius:50px;font-size:18px;cursor:pointer;transition:.3s;}
+form button:hover{background:#2E7D32;transform:scale(1.05);}
+footer{background:#1B5E20;color:white;padding:40px;text-align:center;}
+@media(max-width:768px){
+header h1{font-size:2.5rem;}
+header video{opacity:0.5;}
+.video iframe{height:300px;}
+.pesquisa{flex-direction:column;align-items:center;}
+.pesquisa input{width:90%;border-radius:50px;margin-bottom:10px;}
+.pesquisa button{border-radius:50px;}
+.stats{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="#inicio">Início</a></li>
+<li><a href="#video">Vídeo</a></li>
+<li><a href="#artigos">Pesquisas</a></li>
+<li><a href="#galeria">Galeria</a></li>
+<li><a href="#sustentavel">Sustentável</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+
+<header id="inicio">
+<video autoplay muted loop playsinline>
+<source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+</video>
+<h1>AGRO FORTE</h1>
+<p>Tecnologia, inovação, produtividade e sustentabilidade para o futuro do agronegócio.</p>
+<button class="btn" onclick="document.getElementById('video').scrollIntoView()">Assistir Demonstração</button>
+</header>
+
+<section>
+<h2 class="titulo">Pesquisar Conteúdo Agro</h2>
+<div class="pesquisa">
+<input type="text" id="pesquisa" placeholder="Pesquisar agricultura, drones, sustentabilidade...">
+<button onclick="buscar()">Pesquisar</button>
+</div>
+</section>
+
+<section id="video" class="video">
+<h2 class="titulo">Vídeo Demonstrativo</h2>
+<iframe src="https://www.youtube.com/embed/ScMzIvxBSi4" allowfullscreen></iframe>
+</section>
+
+<section id="artigos">
+<h2 class="titulo">Pesquisas e Artigos Detalhados</h2>
+<div class="article-cards">
+<div class="article-card">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80">
+<div class="article-content">
+<h3>Agricultura Inteligente</h3>
+<p>Uso de sensores e drones para monitoramento de lavouras, análise de solo e aumento da produtividade com práticas sustentáveis.</p>
+<a href="https://www.fao.org/sustainability/en/" target="_blank">Ler mais</a>
+</div>
+</div>
+
+<div class="article-card">
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80">
+<div class="article-content">
+<h3>Produção Sustentável</h3>
+<p>Práticas agrícolas que reduzem impacto ambiental, economizam água, preservam biodiversidade e garantem alimentos de qualidade.</p>
+<a href="https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/sustainable-agriculture" target="_blank">Ler mais</a>
+</div>
+</div>
+
+<div class="article-card">
+<img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=80">
+<div class="article-content">
+<h3>Agro 4.0 e Automação</h3>
+<p>Inteligência Artificial, IoT e automação no campo, aumentando eficiência, reduzindo custos e melhorando o planejamento agrícola.</p>
+<a href="https://www.mdpi.com/2077-0472/16/1/81" target
